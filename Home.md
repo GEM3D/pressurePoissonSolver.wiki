@@ -27,4 +27,6 @@ and `donnacalhoun` is replaced with your user name.
 again, replacing the port number with your port value.
 
 
-Voila!  You are now running a remote copy of a jupyter notebook.  Anything you save will be saved on the remote machine. 
+Voila!  You are now running a remote copy of a jupyter notebook.  Anything you save will be saved on the remote machine.
+
+If several people are all listening on the same port, they will all see any changes made to the notebook.  
