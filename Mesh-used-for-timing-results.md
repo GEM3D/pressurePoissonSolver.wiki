@@ -24,10 +24,19 @@ The corresponding size of each mesh is
 
 The resulting degrees of freedom are then given by 
 
-* DOF on the Div 2 mesh : **2129920**  (130*128^2)
-* DOF on the Div 3 mesh : **8519680**  (130*256^2)
-* DOF on the Div 4 mesh : **34078720** (130*512^2)
+* DOF on the Div 2 mesh : approx. 2.1 million (2129920 = 130*128^2)
+* DOF on the Div 3 mesh : approx. 8.5 million (8519680 = 130*256^2)
+* DOF on the Div 4 mesh : approx. 34.1 million  (34078720 = 130*512^2)
 
+Check DOF calculations : 
+```
+>>> print("{:d}".format(128**2*np.sum(c)))
+2129920
+>>> print("{:d}".format(256**2*np.sum(c)))
+8519680
+>>> print("{:d}".format(512**2*np.sum(c)))
+34078720
+```
 
 
 
