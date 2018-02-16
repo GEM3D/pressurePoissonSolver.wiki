@@ -36,11 +36,11 @@ The resulting degrees of freedom for each mesh are give by :
 
 Check DOF calculations : 
 ```
->>> print("{:d}".format(128**2*np.sum(n)))
+>>> 128**2*np.sum(n)
 2129920
->>> print("{:d}".format(256**2*np.sum(n)))
+>>> 256**2*np.sum(n)
 8519680
->>> print("{:d}".format(512**2*np.sum(n)))
+>>> 512**2*np.sum(n)
 34078720
 ```
 
