@@ -1,3 +1,5 @@
+
+***
 ## Mesh characteristics
 
 The mesh used for timing results is a quadtree partition of the unit square, with the number of quadrants at each level given as follows: 
@@ -19,7 +21,7 @@ The mesh used for timing results is a quadtree partition of the unit square, wit
 
 ```
 
-For timing results, three meshes have been created from the partitioned square.  To generate the mesh, we put a uniform Cartesian mesh in each quadrant.  To generate meshes used for weak scaling studies, we increase the mesh size by increasing the number of mesh cells in each quadrant.  The following three meshes (labeled "Div 2", "Div 3" and "Div 4" meshes) 
+For timing results, three meshes have been created from the partitioned square.  To generate the mesh, we put a uniform Cartesian grid in each quadrant.  To generate meshes used for weak scaling studies, we increase the grid size by increasing the number of mesh cells in each quadrant.  The following three meshes (labeled "Div 2", "Div 3" and "Div 4" meshes) 
 have quadrants with grids given by the following sizes :
 
 * Div 2 mesh : 128 x 128 grid in each quadrant
