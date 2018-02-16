@@ -1,13 +1,13 @@
 ## Mesh characteristics
 
-The mesh used for timing results has the following number of levels, grids and so on.
+The mesh used for timing results is a quadtree partition of the unit square, with the number of each quadrant at each level as follows:
 
-* Level 2 : 7 grids
-* Level 3 : 25 grids
-* Level 4 : 33 grids
-* Level 5 : 37 grids
-* Level 6 : 28 grids
-* **Total** number of grids : 130
+* Level 2 : 7 quadrants
+* Level 3 : 25 quadrants
+* Level 4 : 33 quadrants
+* Level 5 : 37 quadrants
+* Level 6 : 28 quadrants
+* **Total** number of quadrants : 130
 
 Check to see that total area adds to 1 :
 
@@ -18,14 +18,15 @@ Check to see that total area adds to 1 :
   1.0000000000000000
 
 ```
-For timing results, these grids have been subdivided 2 ("Div 2" mesh), 3 ("Div 3 mesh") or 4 ("Div 4" mesh) times.  
-The corresponding size of each mesh is 
 
-* Div 2 mesh : 128 x 128
-* Div 3 mesh : 256 x 256
-* Div 4 mesh : 512 x 512
+For timing results, three meshes have been created from the partitioned square.  To generate the mesh, we put a uniform Cartesian mesh in each quadrant.  To generate meshes used for weak scaling studies, we increase the mesh size by increasing the number of mesh cells in each quadrant.  The following three meshes (labeled "Div 2", "Div 3" and "Div 4" meshes) 
+have quadrants with grids given by the following sizes :
 
-The resulting degrees of freedom are then given by 
+* Div 2 mesh : 128 x 128 grid in each quadrant
+* Div 3 mesh : 256 x 256 grid in each quadrant
+* Div 4 mesh : 512 x 512 grid in each quadrant
+
+The resulting degrees of freedom for each mesh are give by : 
 
 * DOF on the Div 2 mesh : approx. 2.1 million (2129920 = 130*128^2)
 * DOF on the Div 3 mesh : approx. 8.5 million (8519680 = 130*256^2)
