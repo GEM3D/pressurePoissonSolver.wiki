@@ -1,5 +1,7 @@
 ## Mesh characteristics
 
+The mesh used for timing results has the following number of levels, grids and so on.
+
 * Level 2 : 7 grids
 * Level 3 : 25 grids
 * Level 4 : 33 grids
@@ -10,10 +12,11 @@
 Check to see that total area adds to 1 :
 
 ```
->>> n = np.arange(2,7).astype('d')
->>> c = np.array([7,25,33,37,28])
->>> print("{:20.16f}".format(np.sum(c*4**(-x))))
+>>> l = np.array([2,3,4,5,6],dtype='d')
+>>> n = np.array([7,25,33,37,28])
+>>> print("{:20.16f}".format(np.sum(n*4**(-l))))
   1.0000000000000000
+
 ```
 For timing results, these grids have been subdivided 2 ("Div 2" mesh), 3 ("Div 3 mesh") or 4 ("Div 4" mesh) times.  
 The corresponding size of each mesh is 
@@ -30,11 +33,11 @@ The resulting degrees of freedom are then given by
 
 Check DOF calculations : 
 ```
->>> print("{:d}".format(128**2*np.sum(c)))
+>>> print("{:d}".format(128**2*np.sum(n)))
 2129920
->>> print("{:d}".format(256**2*np.sum(c)))
+>>> print("{:d}".format(256**2*np.sum(n)))
 8519680
->>> print("{:d}".format(512**2*np.sum(c)))
+>>> print("{:d}".format(512**2*np.sum(n)))
 34078720
 ```
 
