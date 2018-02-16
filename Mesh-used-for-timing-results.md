@@ -1,12 +1,13 @@
 ## Mesh characteristics
 
-* 7 grids at level 2
-* 25 grids at level 3
-* 33 grids at level 4
-* 37 grids at level 5
-* 28 grids at level 6
+* Level 2 : 7 grids
+* Level 3 : 25 grids
+* Level 4 : 33 grids
+* Level 5 : 37 grids
+* Level 6 : 28 grids
+* **Total** number of grids : 130
 
-Check : 
+Check to see that total area adds to 1 :
 
 ```
 >>> n = np.arange(2,7).astype('d')
@@ -14,9 +15,18 @@ Check :
 >>> print("{:20.16f}".format(np.sum(c*4**(-x))))
   1.0000000000000000
 ```
-Degrees of freedom on each mesh : 
+For timing results, these grids have been subdivided 2 ("Div 2" mesh), 3 ("Div 3 mesh") or 4 ("Div 4" mesh) times.  
+The corresponding size of each mesh is 
 
-* 
+* Div 2 mesh : 128 x 128
+* Div 3 mesh : 256 x 256
+* Div 4 mesh : 512 x 512
+
+The resulting degrees of freedom are then given by 
+
+* DOF on the Div 2 mesh : **2129920**  (130*128^2)
+* DOF on the Div 3 mesh : **8519680**  (130*256^2)
+* DOF on the Div 4 mesh : **34078720** (130*512^2)
 
 
 
