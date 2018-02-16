@@ -1,6 +1,6 @@
 ## Mesh characteristics
 
-The mesh used for timing results is a quadtree partition of the unit square, with the number of each quadrant at each level as follows:
+The mesh used for timing results is a quadtree partition of the unit square, with the number of quadrants at each level given as follows: 
 
 * Level 2 : 7 quadrants
 * Level 3 : 25 quadrants
@@ -9,7 +9,7 @@ The mesh used for timing results is a quadtree partition of the unit square, wit
 * Level 6 : 28 quadrants
 * **Total** number of quadrants : 130
 
-Check to see that total area adds to 1 :
+**Check** The total area should sum to 1.
 
 ```
 >>> l = np.array([2,3,4,5,6],dtype='d')
