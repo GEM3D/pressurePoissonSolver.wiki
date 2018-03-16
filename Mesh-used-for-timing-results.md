@@ -21,10 +21,9 @@ The mesh used for timing results is a quadtree partition of the unit square, wit
 
 ```
 
-For timing results, three meshes have been created from the partitioned square.  To generate the mesh, we put a uniform Cartesian grid in each quadrant.  To generate meshes used for weak scaling studies, we increase the number of grids in each quadrant while keeping the same basic 130 quadrants.  The level 0 grid is the coarse 130-mesh with 32x32 grids in each quadrant.  A level 1 grid has a 2x2 array of 32x32 grids, a level three mesh has a 4x4 array of 32x32 grids in each coarse quadrant, and so on.   
+To generate meshes used for weak scaling studies, we increase the number of grids in each quadrant while keeping the same basic 130 quadrants shown in the figure below.  For example,  the "div 0" mesh is the coarse 130-mesh with 32x32 grids in each quadrant.  A "div 1" mesh has a 2x2 array of 32x32 grids in each of the 130 coarse quadrants, and the "div 2" mesh has a 4x4 array of 32x32 grids in each coarse quadrant.    
 
-The following three meshes (labeled "Div 2", "Div 3" and "Div 4" meshes) 
-have quadrants with grids given by the following sizes :
+The following three meshes (labeled "Div 2", "Div 3" and "Div 4" meshes) were used for scaling studies. 
 
 * Div 2 mesh : 4x4 array of 32x32 grids in each quadrant  (2080 total quadrants)
 * Div 3 mesh : 8x8 array of 32x32  grids in each quadrant (8320 total quadrants)
