@@ -5,7 +5,7 @@ We made several observations about about the runs that Brenton and Scott did :
 * The Schur matrix method clearly out-performs the full matrix method for both the HYPRE and AMGX solvers.
 * The actual time spent on the patch solves is negligible;  most of the solve time is spent in solving the Schur matrix system.  
 
-* The Schur matrix method using NVidias AMGX solver shows the best over-all performance (at least 10 times faster than the Schur/hypre approach).  However, there were several issues : 
+* The Schur matrix method using NVidias AMGX solver shows the best over-all performance (at least 10 times faster than the Schur/hypre approach).  However, there were several issues: 
 
     * The AMGX solver does not seem to scale very well (even all times were on the order of seconds)
     * We could not do the larger runs on the AMGX solver (not enough memory on the GPUs?)
