@@ -13,5 +13,8 @@ We made several observations about about the runs that Brenton and Scott did :
 
 The next step is to run on a larger adaptive mesh.  
 
-Here is a plot of the timing results
+Here is a plot and table of the timing results on a "div_3" mesh: 
 
+![Results Table](https://github.com/GEM3D/pressurePoissonSolver/blob/develop/results/poster/results_table.pdf)
+
+![Results plot](https://github.com/GEM3D/pressurePoissonSolver/blob/develop/results/poster/comparison.png)
