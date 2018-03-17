@@ -12,3 +12,6 @@ We made several observations about about the runs that Brenton and Scott did :
     * The number of iterations needed to converge grows with processor count
 
 The next step is to run on a larger adaptive mesh.  
+
+Here is a plot of the timing results
+
