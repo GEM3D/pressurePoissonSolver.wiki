@@ -31,9 +31,9 @@ The following three meshes (labeled "Div 2", "Div 3" and "Div 4" meshes) were us
 
 The resulting degrees of freedom for each mesh are give by : 
 
-* DOF on the Div 2 mesh : approx. 2.1 million (16.5 MB) (2129920 = 130*128^2)
-* DOF on the Div 3 mesh : approx. 8.5 million (65 MB) (8519680 = 130*256^2)
-* DOF on the Div 4 mesh : approx. 34.1 million  (260 MB) (34078720 = 130*512^2)
+* DOF on the Div 2 mesh : approx. 2.1 million (16.5 MB) (2129920 = 2080*32^2)
+* DOF on the Div 3 mesh : approx. 8.5 million (65 MB) (8519680 = 8320*32^2)
+* DOF on the Div 4 mesh : approx. 34.1 million  (260 MB) (34078720 = 33280*32^2)
 
 Check DOF calculations : 
 ```
