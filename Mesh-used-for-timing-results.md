@@ -35,16 +35,6 @@ The resulting degrees of freedom for each mesh are give by :
 * DOF on the Div 3 mesh : approx. 8.5 million (65 MB) (8519680 = 8320*32^2)
 * DOF on the Div 4 mesh : approx. 34.1 million  (260 MB) (34078720 = 33280*32^2)
 
-Check DOF calculations : 
-```
->>> 128**2*np.sum(n)
-2129920
->>> 256**2*np.sum(n)
-8519680
->>> 512**2*np.sum(n)
-34078720
-```
-
 
 
 ![4 level mesh](https://github.com/GEM3D/pressurePoissonSolver/blob/develop/domain_decomp/2D-petsc-example/mesh_4levels.png)
